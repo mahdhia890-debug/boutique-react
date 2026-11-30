@@ -64,19 +64,39 @@ footer {
      color: #fff;
 
 }
+
 main {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
     width: 100%;
+    
+}
+section:nth-child(1){
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+section:nth-child(1) h3 {
+    width: fit-content;
+    height: 40px;
+   text-transform: uppercase;
+}
+
+
+main section:nth-child(2){
     display: grid;
     grid-template-columns: repeat(auto-fit,minmax(150px,200px));
-    flex-grow: 1;
-    max-width: 1000px;
-     margin: 32px auto;
-     align-content: space-around;
-     row-gap: 16px;
-     justify-content: center;
-      gap: 24px;
+    justify-content: center;
+    row-gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+
 }
-main .card {
+
+
+section:nth-child(2) .card {
     height: 300px;
     display: flex;
     flex-direction: column;
@@ -88,11 +108,61 @@ main .card {
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
     gap: 10px;
 }
-main .card img {
+section:nth-child(2) .card img {
     width: 120px;
     height: 90px;
 }
-main .card h3 {
+section:nth-child(2) .card h3 {
+    width: fit-content;
+    height: 40px;
+    display: flex;
+    align-items: center;
+} 
+section:nth-child(2) .card p {
+  font-weight: bold;
+  color: #374151;
+}
+
+section:nth-child(2) .card button {
+  background-color: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 14px;
+  cursor: pointer;
+  text-transform: capitalize;
+}
+
+
+/* main {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(150px,200px));
+    flex-grow: 1;
+    max-width: 1000px;
+     margin: 32px auto;
+     align-content: space-around;
+     row-gap: 16px;
+     justify-content: center;
+      gap: 24px;
+}
+section:nth-child(2) .card {
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+      background-color: #fff;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    gap: 10px;
+}
+section:nth-child(2) .card img {
+    width: 120px;
+    height: 90px;
+}
+section:nth-child(2) .card h3 {
     width: fit-content;
     height: 40px;
     display: flex;
@@ -103,12 +173,12 @@ main .card h3 {
 
 
 
-main .card p {
+section:nth-child(2) .card p {
   font-weight: bold;
   color: #374151;
 }
 
-main .card button {
+section:nth-child(2) .card button {
   background-color: #2563eb;
   color: #fff;
   border: none;
@@ -116,7 +186,7 @@ main .card button {
   padding: 8px 14px;
   cursor: pointer;
   text-transform: capitalize;
-}
+} */
 
 
 
