@@ -1,5 +1,23 @@
-const App = () => {
-  return <h1>Ma Boutique</h1>;
-};
+import './App.css';
+import Header from './components/Header.jsx';
+import ProductCard from './components/ProductCard.jsx';
+import Footer from './components/Footer.jsx';
 
-export default App;
+const App = () => {
+  return (
+    <div className='parent'>
+     <Header/>
+     <main>
+       <ProductCard/>
+       <ProductCard/>
+       <ProductCard/>
+     
+   
+     </main>
+     <Footer/>
+    </div>
+  )
+}
+
+export default App
+

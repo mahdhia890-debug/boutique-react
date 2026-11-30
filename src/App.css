@@ -1,0 +1,237 @@
+ * {
+    margin: 0;
+    padding: 0;
+    -webkit-box-sizing: border-box;
+}
+body {
+     
+   min-height: 100vh;
+   
+}
+.parent {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+   
+  
+}
+header {
+    width: 100%;
+    height: 60px;
+    background-color: #1F2937;
+    display: flex;
+    align-items: stretch;
+    padding: 0 10px;
+   
+
+}
+header h1 {
+    color: #fff;
+    text-transform: capitalize;
+    flex-basis: 30%;
+    display: flex;
+    align-items: center;
+}
+header nav {
+    flex-basis: 70%;
+    flex-shrink: 2;
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+}
+header nav ul {
+    flex-basis: 80%;
+    display: flex;
+    justify-content: flex-end;
+}
+header nav ul a {
+    color: #fff;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    margin-left: 10px;
+
+    
+}
+footer {
+      width: 100%;
+    height: 80px;
+    background-color: #1F2937;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     color: #fff;
+
+}
+main {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(150px,200px));
+    flex-grow: 1;
+    max-width: 1000px;
+     margin: 32px auto;
+     align-content: space-around;
+     row-gap: 16px;
+     justify-content: center;
+      gap: 24px;
+}
+main .card {
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+      background-color: #fff;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    gap: 10px;
+}
+main .card img {
+    width: 120px;
+    height: 90px;
+}
+main .card h3 {
+    width: fit-content;
+    height: 40px;
+    display: flex;
+    align-items: center;
+} 
+
+
+
+
+
+main .card p {
+  font-weight: bold;
+  color: #374151;
+}
+
+main .card button {
+  background-color: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 14px;
+  cursor: pointer;
+  text-transform: capitalize;
+}
+
+
+
+
+
+
+ /* * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background-color: #f3f4f6;
+  font-family: Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+.parent {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  width: 100%;
+  height: 60px;
+  background-color: #1F2937;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+}
+
+header h1 {
+  color: #fff;
+  font-size: 1.25rem;
+  text-transform: capitalize;
+}
+
+header nav ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+header nav ul a {
+  color: #fff;
+  text-decoration: none;
+  text-transform: capitalize;
+}
+
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 1100px;
+  margin: 32px auto;
+  padding: 0 16px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+  align-items: start;
+}
+
+main .card {
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+main .card img {
+  width: 120px;
+  height: 110px;
+  object-fit: contain;
+}
+
+main .card h3 {
+  font-size: 1rem;
+  text-align: center;
+  color: #111827;
+}
+
+main .card p {
+  font-weight: bold;
+  color: #374151;
+}
+
+main .card button {
+  background-color: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 14px;
+  cursor: pointer;
+  text-transform: capitalize;
+}
+
+main .card button:hover {
+  background-color: #1d4ed8;
+}
+
+footer {
+  width: 100%;
+  height: 80px;
+  background-color: #1F2937;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+} */
