@@ -12,7 +12,6 @@ const App = () => {
        <Section titre="Nos produits">
           <ProductList produits={produits}/>
        </Section>
-       
      </main>
      <Footer/>
     </div>
