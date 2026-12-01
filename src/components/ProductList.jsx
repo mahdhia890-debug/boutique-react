@@ -1,11 +1,11 @@
 
-import produits from '../data/produits.js';
+
 import ProductCard from './ProductCard.jsx';
-const ProductList = () => {
+const ProductList = ({produits}) => {
   return (
-   <>
+   <div>
      {produits.map((p)=>(<ProductCard key={p.id} imgSrc={p.thumbnail} titre={p.title} prix={p.price}/>))}
-   </>
+   </div>
   );
 }
 

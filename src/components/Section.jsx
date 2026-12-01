@@ -1,15 +1,14 @@
 import ProductList from './ProductList.jsx';
 
-const Section = () => {
+const Section = ({titre, children}) => {
   return (
-    <>
-    <section>
-       <h3>Nos produits</h3>
+
+    <section className='section'>
+       <h2>{titre}</h2>
+       {children}
     </section>
-    <section>
-       <ProductList/>
-    </section>
-    </>
+    
+  
     
   );
 }
